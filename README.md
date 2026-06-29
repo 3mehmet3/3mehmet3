@@ -87,7 +87,7 @@ Desktop-based loan management system implementing:
 - Backend development
 - Spring Boot
 - System design fundamentals
-- Preparing for backend internship opportunities
+
 
 ---
 
